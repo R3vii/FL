@@ -1038,3 +1038,4282 @@ liczba mnoga
 złość
 oświadczenie
 kontynent
+wiertarka
+wiertarka udarowa
+wiertarko-wkrętarka
+wkrętarka
+młotowiertarka
+szlifierka kątowa
+szlifierka oscylacyjna
+szlifierka taśmowa
+szlifierka mimośrodowa
+piła tarczowa
+piła łańcuchowa
+piła ręczna
+piła stołowa
+wyrzynarka
+frezarka
+strug elektryczny
+heblarka
+opalarka
+lutownica
+spawarka
+kompresor
+klucz udarowy
+klucz francuski
+klucz nastawny
+klucz oczkowy
+klucz płaski
+młotek
+młotek gumowy
+młotek drewniany
+śrubokręt
+wkrętak
+kombinerki
+obcęgi
+szczypce
+szczypce uniwersalne
+siekiera
+topór
+łopata
+szpadel
+widły
+grabie
+motyka
+kosiarka
+podkaszarka
+odkurzacz
+poziomica
+miarka zwijana
+drabina
+taczka
+parasol
+budzik
+patelnia
+czajnik
+rower
+latarka
+aparat fotograficzny
+suszarka do włosów
+żelazko
+toster
+mikser
+blender
+ekspres do kawy
+robot kuchenny
+piekarnik
+kuchenka
+lodówka
+zamrażarka
+zmywarka
+pralka
+suszarka do prania
+odkurzacz bezprzewodowy
+wiertło
+bit
+freza
+tarcza
+brzeszczot
+klucz imbusowy
+klucz oczkowy
+młotowiertarka SDS
+poziomica laserowa
+dalmierz
+wykrywacz przewodów
+lut
+cyna
+topnik
+spoiwo
+elektroda
+butla gazowa
+reduktor
+wąż
+szybkozłączka
+pistolet do kleju
+klej na gorąco
+taśma miernicza
+suwmiarka
+kątomierz
+cyrkiel
+linijka
+ekierka
+piła do metalu
+piła do drewna
+piła do gipsu
+nożyce do blachy
+nożyce do żywopłotu
+sekator
+podkaszarka akumulatorowa
+kosa
+kosa spalinowa
+wykaszarka
+aerator
+walec ogrodowy
+szlauf
+zraszacz
+konewka
+łopatka
+sadzarka
+rozsada
+donica
+skrzynka
+paleta
+wózek
+taczka ogrodowa
+drabina aluminiowa
+drabina drewniana
+rusztowanie
+podest
+kask
+okulary ochronne
+rękawice
+maska
+słuchawki ochronne
+kamizelka
+fartuch
+kombinezon
+buty robocze
+kolana
+kolanówki
+pasek narzędziowy
+skrzynka narzędziowa
+walizka narzędziowa
+organizer
+szuflada
+półka
+wieszak
+haczyk
+uchwyt
+śruba
+nakrętka
+podkładka
+wkręt
+kolek
+kołek rozporowy
+dybel
+kotwa
+zawias
+kłódka
+klamka
+zamek
+zasuwa
+łańcuch
+linka
+karabinek
+uchwyt linki
+krętlik
+lina
+sznurek
+drut
+opaska
+trytytka
+taśma
+klej
+silikon
+pianka
+uszczelka
+folia
+plandeka
+worek
+skrzynia
+beczka
+kanister
+butelka
+słoik
+puszka
+kubek
+szklanka
+talerz
+miska
+garnek
+rondel
+patelnia grillowa
+deska do krojenia
+nóż
+widelec
+łyżka
+łyżeczka
+choinka
+ozdoba
+lampion
+świeczka
+zapalniczka
+zapałki
+latarka czołowa
+lampa
+żarówka
+przedłużacz
+gniazdko
+wtyczka
+ładowarka
+powerbank
+kabel
+adapter
+pilot
+bateria
+akumulator
+ładowarka sieciowa
+sekator
+sekator dwuręczny
+nożyce ogrodnicze
+nożyce do trawy
+podkaszarka ręczna
+kosa
+kosa spalinowa
+wykaszarka
+grabie metalowe
+grabie plastikowe
+grabie wachlarzowe
+widły ogrodowe
+widły do obornika
+szpadel
+szpadel ostry
+łopata
+łopatka
+motyka
+motyczka
+pielnik
+kultywator
+aerator
+walec
+bronka
+sierp
+kosiarka ręczna
+kosiarka elektryczna
+kosiarka spalinowa
+kosiarka akumulatorowa
+kosiarka bębnowa
+kosiarka rotacyjna
+traktor ogrodowy
+pompa ogrodowa
+pompa zanurzeniowa
+pompa hydroforowa
+zbiornik na wodę
+beczka na deszczówkę
+konewka
+konewka metalowa
+zraszacz
+zraszacz obrotowy
+szlauf
+wąż ogrodowy
+szybkozłączka
+złączka
+reduktor
+sitko
+doniczka
+donica
+skrzynka balkonowa
+paleta
+wózek ogrodowy
+taczka
+taczka dwukołowa
+wózek transportowy
+drabina
+drabina przystawna
+drabina rozstawna
+drabina teleskopowa
+rusztowanie
+podest
+kask
+okulary ochronne
+gogle
+rękawice ochronne
+rękawice robocze
+maska przeciwpyłowa
+półmaska
+słuchawki ochronne
+kamizelka ostrzegawcza
+fartuch roboczy
+kombinezon
+buty robocze
+trzewiki
+kalosze
+kolanówki
+nakolanniki
+pasek narzędziowy
+skrzynka narzędziowa
+walizka narzędziowa
+organizer
+skrzynka na śruby
+pojemnik
+szuflada
+półka
+wieszak
+haczyk
+uchwyt
+uchwyt ścienny
+mocowanie
+kołek
+kołek rozporowy
+dybel
+kotwa
+śruba
+śruba samogwintująca
+wkręt
+nakrętka
+podkładka
+zawleczka
+zawias
+kłódka
+klamka
+zamek
+zasuwa
+łańcuch
+linka
+lina
+sznurek
+drut
+opaska
+trytytka
+taśma klejąca
+taśma izolacyjna
+taśma miernicza
+klej
+klej montażowy
+silikon
+pianka montażowa
+uszczelka
+folia
+plandeka
+worek
+skrzynia
+beczka
+kanister
+butelka
+słoik
+puszka
+kubek
+szklanka
+talerz
+miska
+garnek
+rondel
+patelnia
+patelnia grillowa
+deska do krojenia
+nóż
+widelec
+łyżka
+łyżeczka
+lutownica
+lutownica transformatorowa
+stacja lutownicza
+cyna
+topnik
+lut
+spoiwo
+elektroda
+butla gazowa
+reduktor
+wąż
+szybkozłączka
+pistolet do kleju
+klej na gorąco
+multimetr
+miernik
+miernik napięcia
+wykrywacz przewodów
+dalmierz
+poziomica laserowa
+poziomica wodna
+poziomica rurkowa
+kątomierz
+suwmiarka
+cyrkiel
+linijka
+ekierka
+miarka zwijana
+taśma miernicza
+latarka
+latarka czołowa
+lampa
+lampa robocza
+żarówka
+budzik
+zegar
+zegarek
+kalendarz
+notes
+długopis
+ołówek
+pióro
+marker
+zakreślacz
+gumka
+linijka
+nożyczki
+zszywacz
+dziurkacz
+taśma
+klej
+koperta
+kartka
+blok
+teczka
+plecak
+torba
+walizka
+parasol
+parasolka
+kurtka
+płaszcz
+sweter
+bluza
+koszula
+spodnie
+spódnica
+sukienka
+buty
+trzewiki
+sandały
+klapki
+skarpety
+rękawiczki
+czapka
+szalik
+pasek
+portfel
+klucze
+okulary
+zegarek
+bransoletka
+naszyjnik
+pierścionek
+czajnik elektryczny
+czajnik tradycyjny
+ekspres do kawy
+ekspres ciśnieniowy
+kawiarka
+młynek do kawy
+toster
+toster na kanapki
+mikser
+mikser ręczny
+blender
+blender kielichowy
+robot kuchenny
+malakser
+sokowirówka
+wyciskarka
+frytkownica
+frytkownica beztłuszczowa
+piekarnik
+piekarnik elektryczny
+piekarnik gazowy
+kuchenka
+kuchenka indukcyjna
+kuchenka ceramiczna
+kuchenka gazowa
+mikrofalówka
+lodówka
+zamrażarka
+zamrażalnik
+zmywarka
+pralka
+pralko-suszarka
+suszarka do prania
+odkurzacz
+odkurzacz bezprzewodowy
+odkurzacz pionowy
+odkurzacz piorący
+żelazko
+parownica
+deska do prasowania
+suszarka do włosów
+lokówka
+prostownica
+golarka
+maszynka do strzyżenia
+szczoteczka elektryczna
+waga kuchenna
+waga łazienkowa
+termometr kuchenny
+termometr pokojowy
+okap
+zlew
+bateria
+kran
+sitko
+durszlak
+cedzak
+tarka
+obieraczka
+łopatka kuchenna
+szpatułka
+trzepaczka
+wałek
+foremka
+blacha
+ruszt
+garnek
+rondel
+patelnia
+patelnia grillowa
+patelnia teflonowa
+wok
+kubek
+szklanka
+kieliszek
+karafka
+dzbanek
+dzbanek do herbaty
+imbryk
+termos
+pojemnik
+pojemnik próżniowy
+miska
+talerz
+talerz głęboki
+talerz płaski
+miska głęboka
+sztućce
+nóż
+nóż kuchenny
+nóż szefa kuchni
+nóż do chleba
+obierak
+widelec
+łyżka
+łyżeczka
+łyżka wazowa
+choćka
+deska do krojenia
+deska drewniana
+podkładka
+sito
+młynek
+moździerz
+ubijak
+forma do ciasta
+foremka do muffinek
+papilotka
+sylikon
+szpatułka silikonowa
+kolczyki
+telewizor
+monitor
+laptop
+komputer
+tablet
+telefon
+smartfon
+klawiatura
+mysz
+głośnik
+słuchawki
+mikrofon
+kamera
+aparat fotograficzny
+aparat kompaktowy
+lusterko
+obiektyw
+statyw
+lampa błyskowa
+drukarka
+skaner
+router
+modem
+dysk zewnętrzny
+pendrive
+karta pamięci
+czytnik kart
+ładowarka
+kabel USB
+przedłużacz
+listwa zasilająca
+zasilacz
+stabilizator
+UPS
+pilot
+bateria
+akumulator
+powerbank
+zegar
+budzik
+zegarek
+kalendarz
+notes
+długopis
+ołówek
+pióro
+marker
+zakreślacz
+gumka
+linijka
+nożyczki
+zszywacz
+dziurkacz
+taśma
+klej
+koperta
+kartka
+blok
+teczka
+segregator
+kosz na śmieci
+miotła
+szczotka
+szufelka
+wiaderko
+mop
+ściereczka
+gąbka
+ręcznik
+mydło
+szampon
+pasta do zębów
+szczoteczka
+grzebień
+lusterko
+dom
+dom jednorodzinny
+dom szeregowy
+dom wolnostojący
+mieszkanie
+kawalerka
+apartament
+pokój
+salon
+kuchnia
+łazienka
+toaleta
+sypialnia
+gabinet
+przedpokój
+korytarz
+piwnica
+strych
+poddasze
+taras
+balkon
+loggia
+ogród
+podwórko
+garaż
+szopa
+altana
+drzwi
+okno
+okno dachowe
+brama
+furtka
+brama garażowa
+ściana
+sufit
+podłoga
+parkiet
+panele
+kafelki
+dywan
+wykładzina
+schody
+poręcz
+balustrada
+kominek
+piec
+kaloryfer
+grzejnik
+wentylator
+klimatyzator
+wentylacja
+instalacja
+rura
+kran
+zlew
+bateria
+prysznic
+wanna
+umywalka
+muszla klozetowa
+lustro
+szafka
+szafa
+szafa wnękowa
+garderoba
+komoda
+półka
+regał
+biurko
+krzesło
+fotel
+kanapa
+sofa
+łóżko
+łóżko piętrowe
+materac
+poduszka
+kołdra
+prześcieradło
+koc
+dywanik
+firanka
+zasłona
+roleta
+żaluzja
+lampa
+żyrandol
+kinkiet
+świecznik
+lustro
+obraz
+plakat
+zegar
+wazon
+kwiat doniczkowy
+matka
+ojciec
+mama
+tata
+rodzice
+syn
+córka
+dziecko
+dzieci
+brat
+siostra
+rodzeństwo
+babcia
+dziadek
+dziadkowie
+wnuk
+wnuczka
+wnuki
+ciocia
+wujek
+kuzyn
+kuzynka
+siostrzeniec
+siostrzenica
+bratanek
+bratanica
+teść
+teściowa
+zięć
+synowa
+mąż
+żona
+małżonek
+małżonka
+narzeczony
+narzeczona
+partner
+partnerka
+przyjaciel
+przyjaciółka
+kolega
+koleżanka
+znajomy
+znajoma
+sąsiad
+sąsiadka
+człowiek
+osoba
+ludzie
+mężczyzna
+kobieta
+chłopiec
+dziewczyna
+chłopak
+niemowlę
+maluch
+nastolatek
+dorosły
+senior
+starszy pan
+starsza pani
+natura
+przyroda
+świat
+ziemia
+niebo
+słońce
+księżyc
+gwiazda
+gwiazdy
+planeta
+wszechświat
+kosmos
+chmura
+chmury
+deszcz
+burza
+grad
+śnieg
+śnieżyca
+mgła
+wiatr
+wicher
+huragan
+tornado
+powódź
+upał
+mróz
+szron
+lód
+lód
+lodowiec
+jezioro
+rzeka
+strumień
+potok
+morze
+ocean
+zatoka
+wybrzeże
+plaża
+wydma
+wyspa
+półwysep
+góra
+góry
+szczyt
+zbocze
+dolina
+wąwóz
+jaskinia
+las
+las iglasty
+las liściasty
+polana
+łąka
+pole
+pastwisko
+bagno
+bór
+krzew
+drzewo
+drzewo iglaste
+drzewo liściaste
+pień
+konar
+gałąź
+liść
+liście
+kwiat
+kwiaty
+trawa
+mech
+paproć
+grzyb
+grzyby
+owoc
+owoce
+warzywo
+warzywa
+ziemniak
+marchew
+burak
+cebula
+czosnek
+kapusta
+sałata
+ogórek
+pomidor
+papryka
+dynia
+cukinia
+bakłażan
+brokuł
+kalafior
+groch
+fasola
+bób
+kukurydza
+pszenica
+żyto
+jęczmień
+owies
+ryż
+kasza
+mąka
+chleb
+bułka
+bułeczka
+rogalik
+chałka
+mięso
+drób
+wołowina
+wieprzowina
+cielęcina
+baranina
+kurczak
+indyk
+kaczka
+gęś
+ryba
+ryby
+łosoś
+dorsz
+makrela
+śledź
+karp
+pstrąg
+tuńczyk
+owoce morza
+krewetki
+małże
+kalmary
+jajko
+jajka
+nabiał
+mleko
+śmietana
+śmietanka
+jogurt
+kefir
+maślanka
+ser
+ser żółty
+ser biały
+twaróg
+masło
+margaryna
+tłuszcz
+olej
+oliwa
+ocet
+sól
+pieprz
+cukier
+miód
+dżem
+powidła
+konfitura
+syrop
+czekolada
+cukierki
+ciastko
+ciasto
+tort
+piernik
+lody
+deser
+budyń
+kisiel
+galaretka
+kompot
+sok
+woda
+woda mineralna
+herbata
+kawa
+kakao
+napój
+lemoniada
+piwo
+wino
+wódka
+whisky
+koktajl
+zupa
+rosół
+barszcz
+żurek
+pomidorowa
+ogórkowa
+grzybowa
+kapuśniak
+chłodnik
+krupnik
+gulasz
+bigos
+kotlet
+kotlet schabowy
+kotlet mielony
+pieczeń
+pierogi
+pierogi ruskie
+pierogi z mięsem
+kluski
+kopytka
+pizza
+makaron
+spaghetti
+lasagne
+ryż
+kasza
+kasza gryczana
+kasza jaglana
+kasza manna
+płatki owsiane
+musli
+owsianka
+kanapka
+tost
+sałatka
+surówka
+dressing
+sos
+majonez
+ketchup
+musztarda
+przyprawa
+zioła
+bazylia
+oregano
+tymianek
+rozmaryn
+pietruszka
+koperek
+szczypiorek
+lubczyk
+mięta
+cynamon
+wanilia
+gałka muszkatołowa
+curry
+papryka słodka
+papryka ostra
+chili
+imbir
+kosmetyczka
+ciało
+głowa
+twarz
+oko
+oczy
+ucho
+uszy
+nos
+usta
+wargi
+zęby
+język
+szyja
+kark
+ramię
+bark
+łokieć
+przedramię
+dłoń
+palec
+palce
+paznokieć
+klatka piersiowa
+pierś
+brzuch
+plecy
+kręgosłup
+biodro
+noga
+udo
+kolano
+łydka
+stopa
+stopy
+palce u stóp
+skóra
+włosy
+kość
+kości
+mięsień
+mięśnie
+krew
+serce
+płuca
+wątroba
+nerki
+żołądek
+jelita
+mózg
+nerw
+żyła
+tętnica
+zdrowie
+choroba
+gorączka
+kaszel
+katar
+ból
+ból głowy
+ból brzucha
+przeziębienie
+grypa
+infekcja
+alergia
+recepta
+lekarstwo
+lek
+tabletka
+syrop
+maść
+plaster
+bandaż
+zastrzyk
+szczepienie
+badanie
+diagnoza
+terapia
+rehabilitacja
+pies
+kot
+kociak
+szczeniak
+koń
+krowa
+byk
+cielę
+owca
+baran
+jagnię
+koza
+kozioł
+świnia
+prosię
+kura
+kogut
+kurczak
+kaczka
+gęś
+indyk
+gołąb
+wróbel
+sikorka
+jaskółka
+bocian
+sowa
+orzeł
+jastrząb
+sokół
+kruk
+wrona
+sroka
+gil
+szpak
+dzięcioł
+lis
+wilk
+niedźwiedź
+zając
+królik
+jeleń
+sarna
+łoś
+dzik
+borsuk
+kuna
+łasica
+bóbr
+wydra
+ryś
+żbik
+wiewiórka
+jeż
+mysz
+szczur
+chomik
+świnka morska
+kret
+nietoperz
+żaba
+ropucha
+jaszczurka
+wąż
+żmija
+żółw
+krokodyl
+ryba
+rekin
+wieloryb
+delfin
+foka
+mewa
+pelikan
+pingwin
+struś
+paw
+papuga
+kanarek
+żółw
+ślimak
+pająk
+mrówka
+pszczoła
+osa
+szerszeń
+trzmiel
+mucha
+komar
+ważka
+motyl
+ćma
+biedronka
+chrząszcz
+konik polny
+pasikonik
+dżdżownica
+przedłużacz
+gniazdko
+wtyczka
+ładowarka
+powerbank
+kabel
+adapter
+pilot
+bateria
+akumulator
+ładowarka sieciowa
+ładowarka samochodowa
+zasilacz
+stabilizator
+listwa zasilająca
+roślina
+kwiat
+trawa
+drzewo
+krzew
+bylina
+roślina jednoroczna
+roślina dwuletnia
+sadzonka
+nasiono
+korzeń
+łodyga
+liść
+kwiatostan
+owoc
+warzywo
+zioło
+zioła
+lawenda
+róża
+tulipan
+narcyz
+hiacynt
+stokrotka
+bratek
+mak
+chaber
+słonecznik
+lilia
+piwonia
+hortensja
+azalia
+rododendron
+jaśmin
+bez
+fiołek
+petunia
+begonia
+pelargonia
+surfinia
+dalia
+mieczyk
+georginia
+aster
+chryzantema
+goździk
+konwalia
+przebiśnieg
+krokus
+zawilec
+wrzos
+paproć
+bluszcz
+pogoda
+prognoza pogody
+temperatura
+ciepło
+zimno
+mróz
+upał
+chłód
+wilgotność
+ciśnienie
+wiatr
+wiaterek
+podmuch
+burza
+burza z piorunami
+piorun
+błyskawica
+grzmot
+deszcz
+ulewa
+mżawka
+kapuśniaczek
+grad
+śnieg
+śnieżyca
+zamieć
+zawieja
+szadź
+gołoledź
+mgła
+rosa
+szron
+tęcza
+zorza
+zaćmienie
+wschód słońca
+zachód słońca
+świt
+zmierzch
+noc
+dzień
+południe
+północ
+winorośl
+miasto
+miasteczko
+wieś
+osiedle
+dzielnica
+centrum
+przedmieście
+rynek
+plac
+ulica
+aleja
+bulwar
+promenada
+chodnik
+jezdnia
+droga
+autostrada
+obwodnica
+skrzyżowanie
+rondo
+przejście dla pieszych
+przystanek
+dworzec
+lotnisko
+port
+stacja
+park
+skwer
+las miejski
+ogród botaniczny
+zoo
+cmentarz
+kościół
+katedra
+kaplica
+synagoga
+meczet
+cerkiew
+urząd
+ratusz
+sąd
+prokuratura
+policja
+straż pożarna
+pogotowie
+szpital
+przychodnia
+apteka
+poczta
+bank
+kantor
+sklep
+supermarket
+hipermarket
+market
+piekarnia
+mięsny
+warzywniak
+apteka
+księgarnia
+kwiaciarnia
+drogeria
+kiosk
+restauracja
+kawiarnia
+bar
+pub
+stołówka
+hotel
+motel
+hostel
+schronisko
+kino
+teatr
+opera
+filharmonia
+muzeum
+galeria
+biblioteka
+dom kultury
+świetlica
+basen
+siłownia
+stadion
+hala sportowa
+lodowisko
+park rozrywki
+plac zabaw
+praca
+zawód
+stanowisko
+firma
+przedsiębiorstwo
+zakład
+fabryka
+warsztat
+biuro
+magazyn
+budowa
+kopalnia
+gospodarstwo
+farma
+szkoła
+uczelnia
+urząd
+instytucja
+organizacja
+spółka
+spółdzielnia
+korporacja
+startup
+pracodawca
+pracownik
+pracownica
+kierownik
+kierowniczka
+dyrektor
+prezes
+szef
+menedżer
+specjalista
+stażysta
+praktykant
+uczeń
+student
+nauczyciel
+wykładowca
+profesor
+lekarz
+pielęgniarka
+ratownik
+farmaceuta
+dentysta
+weterynarz
+prawnik
+adwokat
+sędzia
+prokurator
+notariusz
+księgowy
+ekonomista
+bankowiec
+urzędnik
+policjant
+strażak
+żołnierz
+listonosz
+kierowca
+maszynista
+pilot
+marynarz
+rybak
+rolnik
+ogrodnik
+leśnik
+inżynier
+architekt
+budowlaniec
+murarz
+cieśla
+stolarz
+dekarz
+hydraulik
+elektryk
+spawacz
+tokarz
+ślusarz
+mechanik
+blacharz
+lakiernik
+malarz
+tapicer
+krawiec
+szewc
+piekarz
+cukiernik
+rzeźnik
+kucharz
+kelner
+barman
+sprzedawca
+kasjer
+magazynier
+logistyk
+kurier
+dziennikarz
+redaktor
+fotograf
+grafik
+programista
+informatyk
+tester
+analityk
+naukowiec
+chemik
+fizyk
+biolog
+matematyk
+historyk
+geograf
+psycholog
+socjolog
+pedagog
+terapeuta
+tłumacz
+aktor
+muzyk
+piosenkarz
+tancerz
+reżyser
+pisarz
+poeta
+artysta
+szkoła
+przedszkole
+żłobek
+podstawówka
+liceum
+technikum
+zawodówka
+uczelnia
+uniwersytet
+politechnika
+akademia
+kolegium
+semestr
+rok szkolny
+lekcja
+zajęcia
+wykład
+ćwiczenia
+laboratorium
+egzamin
+sprawdzian
+kartkówka
+test
+ocena
+stopień
+świadectwo
+dyplom
+indeks
+dziennik
+plan lekcji
+przerwa
+wakacje
+ferie
+kolonie
+obóz
+wycieczka
+podręcznik
+zeszyt
+ćwiczeniówka
+atlas
+słownik
+encyklopedia
+lektura
+biblioteka
+czytelnia
+pracownia
+sala
+klasa
+korytarz
+szatnia
+boisko
+biblioteka szkolna
+pedagog
+wychowawca
+dyrektor szkoły
+rada rodziców
+samorząd
+koło zainteresowań
+olimpiada
+konkurs
+stypendium
+nauka
+wiedza
+umiejętność
+przedmiot
+matematyka
+polski
+angielski
+niemiecki
+historia
+geografia
+biologia
+chemia
+fizyka
+informatyka
+plastyka
+muzyka
+wychowanie fizyczne
+technika
+religia
+etyka
+
+technika
+technologia
+maszyna
+urządzenie
+mechanizm
+silnik
+silnik elektryczny
+silnik spalinowy
+silnik parowy
+turbina
+pompa
+sprężarka
+przekładnia
+prądnica
+generator
+akumulator
+bateria
+ogniwo
+panel słoneczny
+turbina wiatrowa
+elektrownia
+sieć energetyczna
+instalacja
+przewód
+kabel
+rura
+zawór
+kran
+pomiar
+czujnik
+sensor
+sterownik
+programator
+komputer
+procesor
+pamięć
+dysk
+ekran
+klawiatura
+mysz
+drukarka
+skaner
+router
+serwer
+internet
+sieć
+strona
+aplikacja
+program
+system
+oprogramowanie
+plik
+folder
+katalog
+dokument
+dane
+baza danych
+chmura
+kopii zapasowej
+hasło
+konto
+profil
+logowanie
+aktualizacja
+instalacja
+konfiguracja
+naprawa
+konserwacja
+przegląd
+usterka
+awaria
+narzędzie
+warsztat
+stanowisko pracy
+linia produkcyjna
+automatyzacja
+robot
+dron
+druk 3D
+skaner 3D
+laser
+czujnik ruchu
+czujnik dymu
+alarm
+monitoring
+kamera
+zamek elektroniczny
+kontrola dostępu
+cycki
+cipa
+kurwa
+debil
+idiota
+zjeb
+pedofil
+zjebaniec
+kurwiszon
+dziwka
+dziwak
+być
+mieć
+robić
+zrobić
+iść
+przyjść
+chodzić
+jechać
+pojechać
+jeździć
+biec
+biegać
+stać
+siedzieć
+leżeć
+wstać
+wstawać
+usiąść
+siadać
+położyć
+kłaść
+spać
+obudzić się
+wstać
+myć
+myć się
+kąpać się
+ubierać
+ubierać się
+rozbierać
+rozbierać się
+jeść
+pić
+gotować
+piec
+smażyć
+kroić
+mieszać
+smakować
+wąchać
+słyszeć
+słuchać
+widzieć
+patrzeć
+oglądać
+zobaczyć
+spojrzeć
+mówić
+powiedzieć
+rozmawiać
+krzyczeć
+szeptać
+milczeć
+czytać
+pisać
+napisać
+rysować
+malować
+liczyć
+mierzyć
+ważyć
+kupować
+kupić
+sprzedawać
+sprzedać
+płacić
+zapłacić
+brać
+wziąć
+dawać
+dać
+trzymać
+puszczać
+puścić
+rzucać
+rzucić
+łapać
+złapać
+ciągnąć
+pchać
+pchać się
+nosić
+nieść
+podnosić
+podnieść
+opuszczać
+opuścić
+kłaść
+stawiać
+postawić
+otwierać
+otworzyć
+zamykać
+zamknąć
+wkładać
+włożyć
+wyjmować
+wyjąć
+szukać
+znaleźć
+zgubić
+tracić
+stracić
+odnaleźć
+pracować
+zrobić
+wykonać
+wykonywać
+budować
+zbudować
+naprawiać
+naprawić
+psuć
+zepsuć
+montować
+zamontować
+demontować
+wiercić
+przykręcać
+przykręcić
+odkręcać
+odkręcić
+wbijać
+wbić
+ciąć
+przeciąć
+piłować
+szlifować
+szlifować
+malować
+pomalować
+lakierować
+kleić
+przykleić
+spawać
+lutować
+szyć
+przyszyć
+prasować
+upraść
+prać
+wyprać
+suszyć
+wysuszyć
+czyścić
+wyczyścić
+myć
+umyć
+zmywać
+pozamiatać
+zamieść
+odkurzać
+odkurzyć
+ścierać
+zetrzeć
+prać
+prasować
+składać
+złożyć
+rozkładać
+rozłożyć
+ustawiać
+ustawić
+przestawiać
+przestawić
+porządkować
+posprzątać
+gotować
+ugotować
+piec
+upiec
+smażyć
+usmażyć
+dusić
+udusić
+grillować
+mrozić
+zamrozić
+rozmrażać
+podgrzewać
+podgrzać
+mieszać
+wymieszać
+przyprawiać
+przyprawić
+nalewać
+nalać
+wylewać
+wylać
+napełniać
+napełnić
+pić
+wypić
+jeść
+zjeść
+próbować
+spróbować
+smakować
+kosztować
+powój
+myśleć
+pomyśleć
+wiedzieć
+znać
+poznać
+rozumieć
+zrozumieć
+pamiętać
+zapomnieć
+przypominać
+przypomnieć
+uczyć się
+nauczyć się
+uczyć
+nauczyć
+studiować
+ćwiczyć
+powtarzać
+powtórzyć
+sprawdzać
+sprawdzić
+rozwiązywać
+rozwiązać
+pytać
+zapytać
+odpowiadać
+odpowiedzieć
+mówić
+powiedzieć
+twierdzić
+przeczyć
+zgadzać się
+zgodzić się
+kłócić się
+pokłócić się
+żartować
+śmiać się
+uśmiechać się
+płakać
+smucić się
+cieszyć się
+bać się
+martwić się
+denerwować się
+uspokajać
+uspokoić
+kochać
+lubić
+nienawidzić
+szanować
+podziwiać
+zazdrościć
+życzyć
+chcieć
+pragnąć
+potrzebować
+musieć
+móc
+umieć
+potrafić
+wolnoć
+woleć
+wybierać
+wybrać
+decydować
+zdecydować
+planować
+zaplanować
+próbować
+spróbować
+udawać się
+udać się
+kończyć
+skończyć
+zaczynać
+zacząć
+rozpoczynać
+rozpocząć
+kontynuować
+przerywać
+przerwać
+czekać
+poczekać
+spóźniać się
+spóźnić się
+zdążać
+zdążyć
+wracać
+wrócić
+odchodzić
+odejść
+przychodzić
+przyjść
+wychodzić
+wyjść
+wchodzić
+wejść
+wjeżdżać
+wjechać
+wyjeżdżać
+wyjechać
+przyjeżdżać
+przyjechać
+odjeżdżać
+odjechać
+podróżować
+zwiedzać
+odwiedzać
+odwiedzić
+spotykać
+spotkać
+żegnać
+pożegnać
+witać
+powitać
+dziękować
+podziękować
+przepraszać
+przeprosić
+prosić
+poprosić
+polecać
+polecić
+proponować
+zaproponować
+oferować
+zaoferować
+duży
+mały
+wielki
+ogromny
+malutki
+drobny
+wysoki
+niski
+długi
+krótki
+szeroki
+wąski
+gruby
+cienki
+gruby
+chudy
+ciężki
+lekki
+mocny
+słaby
+silny
+delikatny
+twardy
+miękki
+gładki
+szorstki
+ostry
+tępy
+spiczasty
+okrągły
+kwadratowy
+prostokątny
+trójkątny
+owalny
+płaski
+wklęsły
+wypukły
+prosty
+krzywy
+równy
+nierówny
+gładki
+chropowaty
+nowy
+stary
+młody
+nowoczesny
+staromodny
+świeży
+zgniły
+czysty
+brudny
+suchy
+mokry
+wilgotny
+ciepły
+zimny
+gorący
+letni
+chłodny
+mroźny
+parny
+duszny
+wietrzny
+słoneczny
+pochmurny
+deszczowy
+śnieżny
+mglisty
+burzowy
+biały
+czarny
+czerwony
+zielony
+niebieski
+żółty
+pomarańczowy
+fioletowy
+różowy
+brązowy
+szary
+srebrny
+złoty
+beżowy
+granatowy
+turkusowy
+bordowy
+purpurowy
+kremowy
+piaskowy
+oliwkowy
+jaskrawy
+pastelowy
+ciemny
+jasny
+blady
+wyraźny
+przezroczysty
+matowy
+błyszczący
+lśniący
+kolorowy
+jednokolorowy
+wielobarwny
+pstrokaty
+smaczny
+pyszny
+niedobry
+gorzki
+słodki
+kwaśny
+słony
+ostry
+pikantny
+łagodny
+mdły
+tłusty
+chudy
+soczysty
+chrupiący
+miękki
+rozgotowany
+surowy
+ugotowany
+pieczony
+smażony
+wędzony
+marynowany
+pachnący
+wonny
+bezwonny
+śmierdzący
+aromatyczny
+dobry
+zły
+wspaniały
+świetny
+doskonały
+wybitny
+przeciętny
+słaby
+kiepski
+okropny
+fatalny
+ładny
+brzydki
+piękny
+śliczny
+uroczy
+przystojny
+zgrabny
+elegancki
+schludny
+niechlujny
+czysty
+zadbany
+zaniedbany
+miły
+niemiły
+uprzejmy
+nieuprzejmy
+grzeczny
+niegrzeczny
+kulturalny
+prosty
+skomplikowany
+łatwy
+trudny
+prosty
+złożony
+ważny
+nieważny
+istotny
+drugorzędny
+znany
+nieznany
+sławny
+popularny
+lubiany
+nielubiany
+kochany
+ukochany
+przyjazny
+wrogi
+spokojny
+nerwowy
+opanowany
+wybuchowy
+wesoły
+smutny
+szczęśliwy
+nieszczęśliwy
+zadowolony
+niezadowolony
+podekscytowany
+znudzony
+zaskoczony
+przestraszony
+odważny
+tchórzliwy
+śmiały
+nieśmiały
+pewny
+niepewny
+uczciwy
+nieuczciwy
+szczery
+fałszywy
+pracowity
+leniwy
+sumienny
+niedbały
+mądry
+głupi
+rozsądny
+nierozsądny
+ciekawy
+nudny
+zabawny
+poważny
+dziwny
+normalny
+wyjątkowy
+zwykłybardzo
+trochę
+mało
+dużo
+więcej
+mniej
+najwięcej
+najmniej
+zbyt
+dość
+prawie
+prawie że
+całkiem
+zupełnie
+kompletnie
+wyłącznie
+tylko
+jedynie
+również
+też
+także
+nawet
+przecież
+jednak
+jednakże
+zatem
+więc
+dlatego
+ponieważ
+bo
+gdyż
+albowiem
+owszem
+oczywiście
+naturalnie
+rzeczywiście
+faktycznie
+naprawdę
+istotnie
+szczerze
+poważnie
+dosłownie
+prawie
+niemal
+ledwo
+ledwie
+zaledwie
+dopiero
+już
+jeszcze
+nadal
+wciąż
+ciągle
+stale
+zawsze
+nigdy
+często
+rzadko
+czasem
+niekiedy
+kiedyś
+kiedy
+teraz
+obecnie
+dzisiaj
+wczoraj
+jutro
+pojutrze
+przedwczoraj
+rano
+południe
+wieczorem
+nocą
+późno
+wcześnie
+zaraz
+natychmiast
+zarazem
+jednocześnie
+wreszcie
+w końcu
+nareszcie
+potem
+następnie
+później
+wcześniej
+przedtem
+najpierw
+najpierw
+ostatnio
+niedawno
+niedługo
+wkrótce
+szybko
+wolno
+powoli
+prędko
+biegiem
+cicho
+głośno
+spokojnie
+nerwowo
+ostrożnie
+bezpiecznie
+niebezpiecznie
+dobrze
+źle
+świetnie
+doskonale
+kiepsko
+fatalnie
+ładnie
+brzydko
+przyjemnie
+nieprzyjemnie
+smacznie
+słodko
+gorzko
+kwaśno
+słono
+ostro
+łagodnie
+ciepło
+zimno
+gorąco
+chłodno
+mokro
+sucho
+jasno
+ciemno
+blisko
+daleko
+wysoko
+nisko
+głęboko
+płytko
+szeroko
+wąsko
+długo
+krótko
+tu
+tutaj
+tam
+tutaj
+wszędzie
+nigdzie
+gdzieś
+gdziekolwiek
+gdzie indziej
+w górę
+w dół
+w lewo
+w prawo
+prosto
+na wprost
+w tył
+do przodu
+do tyłu
+na zewnątrz
+do środka
+wewnątrz
+na zewnątrz
+blisko
+obok
+naprzeciwko
+naprzeciw
+wzdłuż
+w poprzek
+ja
+ty
+on
+ona
+ono
+my
+wy
+oni
+one
+mnie
+mi
+mną
+ciebie
+ci
+tobą
+jego
+go
+mu
+nim
+ją
+jej
+nią
+nas
+nam
+nami
+was
+wam
+wami
+ich
+im
+nimi
+siebie
+się
+swoje
+swój
+swa
+swe
+mój
+moja
+moje
+twój
+twoja
+twoje
+jego
+jej
+nasz
+nasza
+nasze
+wasz
+wasza
+wasze
+ich
+ten
+ta
+to
+ci
+te
+tamten
+tamta
+tamto
+tamci
+tamtam
+taki
+taka
+takie
+tacy
+który
+która
+które
+którzy
+jaki
+jaka
+jakie
+jacy
+czyj
+czyja
+czyje
+kto
+co
+ktoś
+coś
+ktokolwiek
+cokolwiek
+nikt
+nic
+każdy
+każda
+każde
+wszyscy
+wszystkie
+wszystko
+żaden
+żadna
+żadne
+inny
+inna
+inne
+taki sam
+taka sama
+takie samo
+sam
+sama
+samo
+sami
+samy
+w
+we
+na
+do
+od
+z
+ze
+za
+pod
+nad
+przed
+przede
+po
+przy
+przez
+przeze
+o
+obok
+koło
+przy
+między
+pomiędzy
+wśród
+pośród
+bez
+oprócz
+zamiast
+prócz
+według
+wedle
+dzięki
+wobec
+naprzeciw
+naprzeciwko
+wzdłuż
+wokół
+naokoło
+dookoła
+ponad
+poniżej
+powyżej
+poprzez
+wbrew
+ku
+w stronę
+w kierunku
+na skutek
+wskutek
+z powodu
+w ciągu
+podczas
+w trakcie
+poza
+poza tym
+oprócz
+łącznie z
+razem z
+i
+oraz
+a
+ale
+lecz
+jednak
+jednakże
+natomiast
+zaś
+z kolei
+lub
+albo
+bądź
+czy
+że
+żeby
+aby
+by
+gdy
+kiedy
+gdyby
+jeśli
+jeżeli
+ponieważ
+bo
+gdyż
+albowiem
+dlatego
+więc
+zatem
+toteż
+przeto
+mimo to
+pomimo to
+chociaż
+choć
+aczkolwiek
+mimo że
+pomimo że
+tak
+tak jak
+jak
+jakby
+niż
+aniżeli
+ani
+ni
+bądź
+czy
+tak więc
+wobec tego
+w takim razie
+jeden
+dwa
+trzy
+cztery
+pięć
+sześć
+siedem
+osiem
+dziewięć
+dziesięć
+jedenaście
+dwanaście
+trzynaście
+czternaście
+piętnaście
+szesnaście
+siedemnaście
+osiemnaście
+dziewiętnaście
+dwadzieścia
+trzydzieści
+czterdzieści
+pięćdziesiąt
+sześćdziesiąt
+siedemdziesiąt
+osiemdziesiąt
+dziewięćdziesiąt
+sto
+dwieście
+trzysta
+czterysta
+pięćset
+sześćset
+siedemset
+osiemset
+dziewięćset
+tysiąc
+milion
+miliard
+bilion
+pierwszy
+drugi
+trzeci
+czwarty
+piąty
+szósty
+siódmy
+ósmy
+dziewiąty
+dziesiąty
+setny
+tysięczny
+połowa
+ćwierć
+jedna trzecia
+dwie trzecie
+kilka
+kilkanaście
+kilkadziesiąt
+kilkaset
+parę
+paręnaście
+wiele
+niewiele
+tyle
+ile
+kilkoro
+oboje
+oboje
+dwoje
+troje
+czworo
+pięcioro
+atak
+atakować
+zaatakować
+bronić
+obronić
+bronic się
+blokować
+zablokować
+unik
+uniknąć
+uchylać się
+uchylić się
+skok
+wyskok
+doskok
+odsok
+ciąć
+rąbać
+rąbnąć
+dźgać
+dźgnąć
+kłuć
+ukłuć
+strzelać
+strzelić
+rzucać
+rzucić
+celować
+wycelować
+trafić
+chybić
+zranić
+ranić
+leczyć
+wyleczyć
+uzdrawiać
+uzdrowić
+zabijać
+zabić
+pokonać
+zwyciężyć
+przegrać
+wygrać
+walczyć
+powalczyć
+bitwa
+walka
+potyczka
+pojedynek
+starcie
+atak
+kontratak
+obrona
+osłona
+tarcza
+pancerz
+zbroja
+hełm
+miecz
+sztylet
+nóż
+topór
+siekiera
+włócznia
+dzida
+łuk
+kusza
+strzała
+bełt
+tarcza
+kolczuga
+napierśnik
+rękawica
+but
+pas
+plecak
+ekwipunek
+inwentarz
+broń
+amunicja
+pocisk
+granat
+bomba
+pułapka
+sidła
+życie
+zdrowie
+energia
+mana
+siła
+moc
+zręczność
+zwinność
+szybkość
+celność
+obrona
+atak
+poziom
+doświadczenie
+punkty doświadczenia
+punkty życia
+punkty many
+obrażenia
+leczenie
+regeneracja
+otrucie
+zatrucie
+paraliż
+spowolnienie
+przyspieszenie
+osłabienie
+wzmocnienie
+klątwa
+błogosławieństwo
+tarcza magiczna
+nietykalność
+niewidzialność
+przezroczystość
+odporność
+podatność
+krytyczne trafienie
+unik
+blok
+kontra
+kombo
+seria
+ładowanie
+odnowienie
+wyczerpanie
+zmęczenie
+głód
+pragnienie
+sen
+przytomność
+nieprzytomność
+śmierć
+odrodzenie
+wskrzeszenie
+magia
+czar
+zaklęcie
+urok
+klątwa
+rytuał
+modlitwa
+inkantacja
+formuła
+pieczęć
+run
+symbol
+znak
+żywioł
+ogień
+woda
+ziemia
+powietrze
+lód
+błyskawica
+piorun
+światło
+cień
+ciemność
+trucizna
+kwas
+energia
+aura
+pole siłowe
+bariera
+portal
+teleportacja
+przywołanie
+wezwanie
+kontrola umysłu
+iluzja
+transformacja
+zmiennokształtność
+niewidzialność
+latania
+lewitacja
+uzdrowienie
+wzmocnienie
+osłabienie
+klątw
+odczarowanie
+rozproszenie
+kontrczar
+żywiołak
+demon
+anioł
+smok
+potwór
+bestia
+stwór
+duch
+zjawа
+upiór
+wampir
+wilkołak
+golem
+sługa
+towarzysz
+zwierzę
+familiar
+gra
+rozgrywka
+gracz
+postać
+bohater
+bohaterka
+awatar
+profil
+konto
+poziom
+ranga
+klasa
+profesja
+umiejętność
+zdolność
+perk
+talent
+statystyka
+atrybut
+ekwipunek
+plecak
+inwentarz
+magazyn
+sklep
+handel
+waluta
+złoto
+srebro
+miedź
+moneta
+cena
+koszt
+nagroda
+łup
+skarb
+przedmiot
+broń
+zbroja
+artefakt
+relikt
+mikstura
+eliksir
+napój
+zwój
+księga
+klucz
+zamek
+drzwi
+przejście
+poziom trudności
+mapa
+minimapa
+kompas
+wskaźnik
+pasek
+przycisk
+menu
+okno
+panel
+zakładka
+ustawienia
+opcje
+zapis
+wczytanie
+restart
+pauza
+misja
+zadanie
+quest
+cel
+nagroda
+wyzwanie
+osiągnięcie
+ranking
+tabela
+wynik
+punkty
+kursor
+ikona
+symbol
+dźwięk
+muzyka
+efekt
+animacja
+grafika
+tekstura
+model
+abstrakcja
+pojęcie
+idea
+koncepcja
+teoria
+hipoteza
+założenie
+wniosek
+argument
+dowód
+dowództwo
+analiza
+synteza
+interpretacja
+definicja
+określenie
+termin
+pojęcie
+znaczenie
+sens
+kontekst
+perspektywa
+punkt widzenia
+stanowisko
+pogląd
+opinia
+ocena
+krytyka
+pochwała
+zarzut
+wątpliwość
+pewność
+niepewność
+ryzyko
+zagrożenie
+szansa
+możliwość
+konieczność
+potrzeba
+cel
+zamierzenie
+intencja
+motywacja
+inspiracja
+ambicja
+aspiracja
+dążenie
+wysiłek
+staranie
+wysiłek
+determinacja
+wytrwałość
+cierpliwość
+sumienność
+rzetelność
+odpowiedzialność
+zobowiązanie
+lojalność
+wierność
+zaufanie
+zaufanie
+szacunek
+poważanie
+autorytet
+prestiż
+reputacja
+opinia publiczna
+społeczeństwo
+wspólnota
+zbiorowość
+grupa społeczna
+warstwa
+klasa społeczna
+elita
+mniejszość
+większość
+imigrant
+uchodźca
+obywatel
+obywatelstwo
+prawo
+ustawa
+konstytucja
+rozporządzenie
+przepis
+kodeks
+sąd
+wyrok
+wyrok
+apelacja
+pozew
+pozew
+pozwany
+powód
+świadek
+dowód
+postępowanie
+śledztwo
+dochodzenie
+oskarżenie
+obrona
+wyrok
+kara
+grzywna
+więzienie
+areszt
+probacja
+władza
+rząd
+parlament
+senat
+posel
+senator
+prezydent
+premier
+minister
+ministerstwo
+urzędnik
+samorząd
+gmina
+powiat
+województwo
+wybory
+kampania
+manifestacja
+protest
+strajk
+negocjacje
+umowa
+traktat
+sojusz
+konflikt
+spór
+kompromis
+mediacja
+
+badanie
+eksperyment
+obserwacja
+pomiar
+analiza
+wynik
+wniosek
+teza
+antyteza
+synteza
+metoda
+metodologia
+procedura
+proces
+zjawisko
+mechanizm
+struktura
+funkcja
+zależność
+związek
+przyczyna
+skutek
+hipoteza
+weryfikacja
+falsyfikacja
+dowód
+dane
+statystyka
+próbka
+populacja
+parametr
+zmienna
+wskaźnik
+procent
+odsetek
+proporcja
+stosunek
+skala
+zakres
+przedział
+granica
+limit
+pułap
+próg
+poziom
+stopień
+natężenie
+częstotliwość
+amplituda
+ciśnienie
+temperatura
+gęstość
+masa
+objętość
+powierzchnia
+objętość
+prędkość
+przyspieszenie
+siła
+energia
+moc
+praca
+sprawność
+wydajność
+efektywność
+optymalizacja
+innowacja
+wynalazek
+odkrycie
+patent
+prototyp
+model
+symulacja
+algorytm
+gospodarka
+ekonomia
+rynek
+podaż
+popyt
+konkurencja
+monopol
+inwestycja
+kapitał
+zysk
+strata
+przychód
+dochód
+koszt
+wydatek
+budżet
+deficit
+nadwyżka
+dług
+kredyt
+pożyczka
+oprocentowanie
+rata
+hipoteka
+leasing
+ubezpieczenie
+polisa
+składka
+emerytura
+renta
+pensja
+wynagrodzenie
+premia
+podatek
+vat
+akcyza
+cło
+inflacja
+deflacja
+recesja
+kryzys
+wzrost
+rozwój
+regres
+prognoza
+tendencja
+trend
+waluta
+kurs
+giełda
+akcja
+obligacja
+fundusz
+portfel
+bankructwo
+upadłość
+restrukturyzacja
+prywatyzacja
+nacjonalizacja
+dotacja
+subwencja
+kultura
+sztuka
+dzieło
+twórczość
+twórca
+artysta
+warsztat
+technika
+styl
+kierunek
+nurt
+gatunek
+konwencja
+tradycja
+dziedzictwo
+zabytek
+muzeum
+wystawa
+ekspozycja
+galeria
+kurator
+kolekcja
+reprodukcja
+oryginał
+kompozycja
+perspektywa
+proporcja
+kontrast
+światło
+cień
+barwa
+faktura
+forma
+treść
+symbolika
+metafora
+alegoria
+ironia
+groteska
+katharsis
+estetyka
+harmonia
+dysonans
+rytm
+melodia
+harmonia
+akord
+tonacja
+tempo
+dynamika
+interpretacja
+wykonanie
+recital
+koncert
+spektakl
+premiera
+inscenizacja
+adaptacja
+scenariusz
+reżyseria
+choreografia
+psychika
+osobowość
+charakter
+temperament
+inteligencja
+pamięć
+uwaga
+percepcja
+wyobraźnia
+myślenie
+rozumowanie
+motywacja
+emocja
+uczucie
+nastrój
+afekt
+stres
+trauma
+lęk
+fobia
+obsesja
+depresja
+nerwica
+psychoza
+terapia
+terapeuta
+pacjent
+sesja
+diagnoza
+profil
+test
+kwestionariusz
+ankieta
+empatia
+asertywność
+samoocena
+samoświadomość
+refleksja
+introspekcja
+świadomość
+podświadomość
+nieświadomość
+sen
+marzenie
+fantazja
+halucynacja
+złudzenie
+iluzja
+środowisko
+ekosystem
+biosfera
+atmosfera
+hydrosfera
+litosfera
+klimat
+mikroklimat
+globalne ocieplenie
+efekt cieplarniany
+emisja
+zanieczyszczenie
+smog
+kwaśne deszcze
+dziura ozonowa
+recykling
+segregacja
+odpady
+składowisko
+spalarnia
+oczyszczalnia
+retencja
+susza
+powódź
+erozja
+degradacja
+rekultywacja
+ochrona
+rezerwat
+park narodowy
+park krajobrazowy
+ostoja
+siedlisko
+gatunek
+podgatunek
+populacja
+bioróżnorodność
+wymieranie
+inwazja
+introdukcja
+migracja
+rozmnażanie
+rozród
+żywienie
+łańcuch pokarmowy
+sieć troficzna
+symbioza
+pasożytnictwo
+drapieżnictwo
+konkurencja
+adaptacja
+ewolucja
+selekcja
+mutacja
+gen
+genom
+komórka
+tkanka
+narząd
+organizm
+miecz
+miecz krótki
+miecz długi
+miecz dwuręczny
+szabla
+sztylet
+nóż bojowy
+topór
+topór bojowy
+siekiera
+halabarda
+włócznia
+dzida
+pika
+lanca
+młot
+młot bojowy
+młot obuchowy
+kij
+pałka
+buława
+cepy
+bicz
+kastet
+łuk
+łuk krótki
+łuk długi
+łuk refleksyjny
+kusza
+proca
+strzała
+bełt
+kołczan
+sałdak
+tarcza
+tarcza okrągła
+tarcza prostokątna
+pawęż
+zbroja
+kolczuga
+napierśnik
+naramiennik
+nagolennik
+hełm
+hełm garnczkowy
+kolczuga
+kirys
+rękawice
+buty
+pas
+pochwa
+troki
+uprząż
+siodło
+wodza
+lejce
+ostroga
+latarka
+lampa naftowa
+świeca
+pochodnia
+latarnia
+kompas
+mapa
+zwój
+pergamin
+księga
+notatnik
+pióro
+atrament
+kałamarz
+pieczęć
+klucz
+wytrych
+zamek
+kłódka
+łańcuch
+lina
+sznur
+haczyk
+kotwica
+sieć
+worek
+plecak
+torba
+sakwa
+skrzynia
+kufer
+beczka
+bukłak
+manierka
+kubek
+miska
+talerz
+łyżka
+nóż
+widelec
+garnek
+kociołek
+patelnia
+ruszt
+krzesiwo
+krzemień
+hubka
+zapałki
+zapalniczka
+olej
+smół
+smoła
+wosk
+tłuszcz
+sól
+cukier
+mąka
+kasza
+chleb
+ser
+mięso
+ryba
+woda
+wino
+piwo
+miód
+herbata
+zioła
+maść
+balsam
+proszek
+eliksir
+mikstura
+odtrutka
+droga
+ścieżka
+szlak
+most
+kładka
+przeprawa
+bród
+prom
+tratwa
+łódź
+statek
+kuter
+żaglowiec
+galera
+łódź podwodna
+balon
+sterowiec
+powóz
+wóz
+rydwan
+karoca
+sanie
+sanki
+namiot
+szałas
+chata
+dom
+dwór
+zamek
+forteca
+twierdza
+wieża
+baszta
+mury
+brama
+fosa
+most zwodzony
+studnia
+fontanna
+piec
+kominek
+kuźnia
+warsztat
+stajnia
+obora
+spichlerz
+młyn
+wiatrak
+tartak
+kopalnia
+kamieniołom
+jaskinia
+krypta
+katakumby
+ruiny
+obeliski
+posąg
+pomnik
+ołtarz
+kapliczka
+krzyż
+studnia
+cysterna
+zbiornik
+kanał
+akwedukt
+tunel
+przejście
+portal
+drewno
+deska
+belka
+kłoda
+pień
+gałąź
+kora
+liść
+słoma
+sitowie
+trawa
+len
+konopie
+bawełna
+wełna
+jedwab
+skóra
+futro
+puch
+pierz
+kość
+róg
+kieł
+szkło
+szkło hartowane
+kryształ
+kamień
+krzemień
+granit
+marmur
+piaskowiec
+wapień
+glina
+cegła
+dachówka
+zaprawa
+beton
+cement
+wapno
+gips
+metal
+żelazo
+stal
+brąz
+miedź
+mosiądz
+cynk
+ołów
+srebro
+złoto
+platyna
+rtęć
+aluminium
+tytan
+węgiel
+koks
+smoła
+żywica
+klej
+kit
+lakier
+farba
+barwnik
+tkanina
+płótno
+sznurek
+nić
+drut
+blacha
+pręt
+rura
+kształtka
+koło
+oś
+piasta
+szprycha
+opona
+dętka
+bieżnik
+hamulec
+dźwignia
+przekładnia
+zębatka
+łańcuch
+pas
+sprzęgło
+łożysko
+wał
+tłok
+cylinder
+zawór
+uszczelka
+śruba
+nakrętka
+podkładka
+kolek
+gwóźdź
+wkręt
+nit
+zawleczka
+sprężyna
+magnes
+cewka
+przewód
+kabel
+wtyczka
+gniazdo
+wyłącznik
+przycisk
+pokrętło
+dźwignia
+wskaźnik
+zegar
+licznik
+skala
+tarcza
+igła
+wskazówka
+szkło
+soczewka
+lustro
+pryzmat
+filtr
+sitko
+sito
+dyszа
+palnik
+świeca zapłonowa
+iskrownik
+akumulator
+bateria
+ogniwo
+panel
+ładowarka
+pierścień
+pierścionek
+obrączka
+naszyjnik
+łańcuszek
+wisiorek
+amulet
+talizman
+bransoleta
+kolczyki
+diadem
+korona
+tiara
+berło
+jabłko królewskie
+płaszcz
+peleryna
+kaptur
+szal
+rękawiczki
+buty
+trzewiki
+sandały
+tobołek
+pas
+sakiewka
+portfel
+szkatułka
+kasetka
+skrzynka
+kufer
+sejf
+zamek
+klucz
+pieczęć
+dyplom
+list
+koperta
+zwój
+księga
+tom
+folio
+pergamin
+atrament
+pióro
+gęsie pióro
+kałamarz
+pieczątka
+mapa
+kompas
+astrolabium
+zegar słoneczny
+klepsydra
+teleskop
+luneta
+lupa
+okulary
+monokl
+cegła
+cegła pełna
+cegła dziurawka
+pustak
+bloczek
+beton komórkowy
+płyta betonowa
+prefabrykat
+strop
+nadproże
+belka stalowa
+krokiew
+krokiew
+łatа
+kontrłata
+deska elewacyjna
+deska tarasowa
+płyta OSB
+płyta gipsowo-kartonowa
+płyta wiórowa
+sklejka
+wełna mineralna
+styropian
+pianka poliuretanowa
+folia paroizolacyjna
+membrana dachowa
+papa
+gont
+dachówka ceramiczna
+dachówka betonowa
+blachodachówka
+ryna
+rura spustowa
+komin
+wkład kominowy
+kratka wentylacyjna
+okno PVC
+okno drewniane
+okno aluminiowe
+szyba zespolona
+parapet
+drzwi wejściowe
+drzwi wewnętrzne
+ościeżnica
+klamka
+zamek
+zawias
+samozamykacz
+uszczelka
+silikon
+pianka montażowa
+klej do płytek
+fuga
+zaprawa klejąca
+tynk
+gładź
+grunt
+farba elewacyjna
+farba lateksowa
+emalia
+lakier
+rozpuszczalnik
+pędzel
+wałek
+kielnia
+paca
+gratka
+szpachelka
+poziomica
+pion
+łata murarska
+mieszadło
+betoniarka
+zagęszczarka
+ubijak
+rusztowanie
+drabina
+dźwig
+podnośnik
+taczka
+samochód
+samochód osobowy
+samochód dostawczy
+ciężarówka
+autobus
+tramwaj
+pociąg
+lokomotywa
+wagon
+metro
+motocykl
+motorower
+skuter
+rower
+rower górski
+rower miejski
+hulajnoga
+deskorolka
+rolki
+quad
+traktor
+kombajn
+koparka
+spychacz
+ładowarka
+walec drogowy
+dźwig
+holownik
+przyczepa
+naczepa
+kabina
+silnik
+silnik benzynowy
+silnik diesla
+silnik elektryczny
+skrzynia biegów
+sprzęgło
+hamulec
+hamulec tarczowy
+hamulec bębnowy
+amortyzator
+zawieszenie
+kierownica
+kierownica
+pedał
+dźwignia zmiany biegów
+licznik
+zegar
+prędkościomierz
+obrotomierz
+akumulator
+alternator
+rozrusznik
+świeca zapłonowa
+filtr powietrza
+filtr oleju
+filtr paliwa
+chłodnica
+wentylator
+pompa paliwa
+wtryskiwacz
+gaźnik
+katalizator
+wydech
+tłumik
+opona
+felga
+koło zapasowe
+klucz do kół
+lewarek
+podnośnik
+linka holownicza
+trójkąt ostrzegawczy
+gaśnica
+apteczka
+kamizelka odblaskowa
+telefon
+smartfon
+telefon stacjonarny
+tablet
+laptop
+komputer stacjonarny
+monitor
+klawiatura
+mysz
+drukarka
+skaner
+kopiarka
+projektor
+rzutnik
+ekran
+głośnik
+soundbar
+słuchawki
+mikrofon
+kamera
+aparat fotograficzny
+lusterko
+obiektyw
+statyw
+lampa błyskowa
+dron
+konsola
+pad
+joystick
+ładowarka
+zasilacz
+kabel USB
+kabel HDMI
+przedłużacz
+listwa zasilająca
+powerbank
+dysk zewnętrzny
+pendrive
+karta pamięci
+czytnik kart
+router
+modem
+switch
+serwer
+drukarka 3D
+skaner 3D
+ploter
+smartwatch
+opaska fitness
+lokalizator
+pilot
+bateria
+akumulator
+obiecować
+obiecać
+apteczka
+bandaż
+bandaż elastyczny
+gaza
+plaster
+plaster opatrunkowy
+kompres
+wata
+opatrunek
+środek dezynfekujący
+woda utleniona
+jodyna
+spirytus
+maść
+krem
+żel
+tabletka
+kapsułka
+syrop
+krople
+aerozol
+inhalator
+ciśnieniomierz
+termometr
+glukometr
+strzykawka
+igła
+wenflon
+kroplówka
+maska
+rękawiczki jednorazowe
+respirator
+defibrylator
+kule
+kula
+balkonik
+wózek inwalidzki
+orteza
+gips
+garnek
+rondel
+patelnia
+wok
+kociołek
+czajnik
+dzbanek
+imbryk
+termos
+miska
+talerz
+talerz głęboki
+miska
+kubek
+szklanka
+kieliszek
+karafka
+sztućce
+nóż
+widelec
+łyżka
+łyżeczka
+łyżka wazowa
+deska do krojenia
+tarka
+obieraczka
+trzepaczka
+wałek
+sitko
+durszlak
+cedzak
+sito
+młynek
+moździerz
+ubijak
+foremka
+blacha
+ruszt
+forma
+pojemnik
+słoik
+butelka
+puszka
+skrzynka
+koszyk
+serweta
+obrus
+ściereczka
+ręcznik
+fartuch
+rąkawica kuchenna
+termometr kuchenny
+waga kuchenna
+doniczka
+skrzynka
+paleta
+wózek
+taczka
+konewka
+zraszacz
+wąż ogrodowy
+szybkozłączka
+szpadel
+łopata
+widły
+grabie
+motyka
+pielnik
+sekator
+nożyce
+kosa
+podkaszarka
+kosiarka
+aerator
+walec
+drabina
+rusztowanie
+plot
+siatka
+płot
+furtka
+brama
+altana
+pergola
+trejaż
+skrzynia
+kompostownik
+beczka
+zbiornik
+pompa
+hydrofor
+instalacja
+zraszacz
+timer
+portfel
+portmonetka
+torebka
+plecak
+walizka
+torba
+saszetka
+etui
+pokrowiec
+zegarek
+bransoletka
+naszyjnik
+pierścionek
+kolczyki
+spinka
+krawat
+muchа
+pasek
+szalik
+czapka
+kapelusz
+rękawiczki
+parasol
+okulary
+okulary przeciwsłoneczne
+klucze
+brelok
+zapalniczka
+notes
+długopis
+ołówek
+gumka
+linijka
+nożyczki
+zszywacz
+dziurkacz
+taśma
+klej
+koperta
+kartka
+portfel
+portmonetka
+torebka
+plecak
+walizka
+torba
+saszetka
+etui
+pokrowiec
+zegarek
+bransoletka
+naszyjnik
+pierścionek
+kolczyki
+spinka
+krawat
+muchа
+pasek
+szalik
+czapka
+kapelusz
+rękawiczki
+parasol
+okulary
+okulary przeciwsłoneczne
+klucze
+brelok
+zapalniczka
+notes
+długopis
+ołówek
+gumka
+linijka
+nożyczki
+zszywacz
+dziurkacz
+taśma
+klej
+koperta
+kartka
+miarka
+temblak
+szyna
+róża pnąca
+trawa ozdobna
+turzyca
+mech
+porost
+grzyb
+pieczarka
+borowik
+podgrzybek
+kurka
+maślak
+koźlarz
+muchomor
+
