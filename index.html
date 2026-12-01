@@ -6,41 +6,42 @@
 <title>Co zajumał szop</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Roboto,system-ui,sans-serif;background:#fef7ff;color:#1d1b20;padding:20px 16px 40px}
-main{max-width:480px;margin:auto;text-align:center}
-h1{font-size:30px;animation:in .5s both}
-.sub{margin:6px 0 16px;color:#49454f}
-#number{font-size:19px;margin-bottom:10px;color:#6750a4}
-#picture{position:relative;aspect-ratio:3/2;border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 2px 10px #0002}
-#picture img{width:100%;height:100%;object-fit:contain;display:block}
+body{font-family:system-ui,sans-serif;background:#fff;color:#111;padding:24px 16px 40px;line-height:1.4}
+main{max-width:460px;margin:0 auto;text-align:center}
+h1{font-size:26px;font-weight:700}
+.sub{margin:4px 0 12px;color:#555;font-size:15px}
+#number{font-size:16px;font-weight:600;color:#444;margin-bottom:12px}
+#picture{position:relative;aspect-ratio:3/2;border:1px solid #111;background:#f5f5f5;overflow:hidden}
+#picture img{width:100%;height:100%;object-fit:contain;display:block;filter:grayscale(100%)}
 #tiles{position:absolute;inset:0;display:grid;grid-template:repeat(2,1fr)/repeat(3,1fr)}
-.tile{background:#6750a4;border:1px solid #eaddff;display:grid;place-items:center;font-size:36px;transition:transform .6s,opacity .6s}
-.tile.open{transform:rotateY(90deg) scale(.8);opacity:0}
-#info{margin:14px 0;min-height:22px;font-weight:600}
-#slots,.row{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px}
+.tile{background:#222;color:#fff;border:1px solid #fff;display:grid;place-items:center;font-size:28px;transition:opacity .25s}
+.tile.open{opacity:0;pointer-events:none}
+#info{margin:14px 0;min-height:22px;font-weight:600;font-size:15px}
+#slots,.row{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 12px}
 .word{display:flex;gap:3px}
-.letter{width:var(--s,24px);height:calc(var(--s,24px)*1.25);border-radius:6px;display:grid;place-items:center;font-weight:700;text-transform:uppercase;background:#e8def8}
-.row{margin:10px 0}
-.row .letter{color:#fff;animation:in .35s both}
-.green{background:#2e7d32}.yellow{background:#f9c11c;color:#1d1b20!important}.red{background:#c62828}
+.letter{width:var(--s,24px);height:calc(var(--s,24px)*1.25);border:1px solid #888;background:#fff;color:#111;display:grid;place-items:center;font-weight:700;text-transform:uppercase;font-size:14px}
+.row{margin:8px 0}
+.black{background:#111;color:#fff;border-color:#111}
+.gray{background:#d4d4d4;color:#111;border:2px solid #111}
+.white{background:#f2f2f2;color:#777;border-color:#ccc}
 form{display:flex;gap:8px;margin-top:16px}
-input{flex:1;min-width:0;height:52px;padding:0 18px;font:inherit;border:1px solid #79747e;border-radius:26px;background:#fff}
-input:focus{outline:2px solid #6750a4}
-button{height:52px;padding:0 22px;font:inherit;font-weight:600;border:0;border-radius:26px;background:#6750a4;color:#fff;cursor:pointer;transition:.2s}
-button:active{transform:scale(.95);border-radius:12px}
-#share{margin-top:10px}
-.legend{font-size:13px;color:#49454f;margin-top:14px}
+input{flex:1;min-width:0;height:44px;padding:0 14px;font:inherit;color:#111;background:#fff;border:1px solid #111}
+input:focus{outline:2px solid #111;outline-offset:1px}
+button{height:44px;padding:0 18px;font:inherit;font-weight:600;color:#fff;background:#111;border:1px solid #111;cursor:pointer}
+button:disabled{background:#ccc;border-color:#ccc;color:#666;cursor:not-allowed}
+button:not(:disabled):hover{background:#333}
+#share{margin-top:12px;background:#fff;color:#111}
+#share:hover{background:#eee}
+.legend{font-size:13px;color:#555;margin-top:16px;border-top:1px solid #ddd;padding-top:12px}
 [hidden]{display:none!important}
-.shake{animation:shake .4s}
-@keyframes shake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
-@keyframes in{from{opacity:0;transform:translateY(12px) scale(.8)}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.shake{animation:shake .3s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
 </style>
 </head>
 <body>
 <main>
-  <h1>🦝 Co zajumał szop</h1>
-  <p class="sub">Zgadnij po obrazie co dzisiaj zajumał</p>
+  <h1>Co zajumał szop</h1>
+  <p class="sub">Zgadnij po obrazie, co dzisiaj zajumał</p>
   <h2 id="number"></h2>
   <div id="picture"><img id="img" alt="Ukryty przedmiot"><div id="tiles"></div></div>
   <p id="info" aria-live="polite"></p>
@@ -52,18 +53,21 @@ button:active{transform:scale(.95);border-radius:12px}
   </form>
   <button id="share" hidden>Udostępnij wynik</button>
   <div id="rows"></div>
-  <p class="legend">🟩 dobre miejsce · 🟨 litera jest w haśle, ale gdzie indziej<br>🟥 brak litery (lub kolejnego jej powtórzenia). Spacje się nie liczą.</p>
+  <p class="legend"><strong>Czarne</strong> – dobre miejsce · <strong>Szare w ramce</strong> – w haśle, ale gdzie indziej<br><strong>Jasne</strong> – brak litery (lub kolejnego jej powtórzenia). Spacje się nie liczą.</p>
 </main>
 <script src="zagadki.js"></script>
 <script>
-// Zagadki są w pliku zagadki.js
 const pad = n => String(n).padStart(2, '0');
 const today = () => { const d = new Date(); return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`; };
 const START_DAY = today();
-// pokazujemy ostatnią zagadkę, której data już nadeszła
+
 let index = 0;
 ZAGADKI.forEach((z, i) => { if (z.data <= START_DAY) index = i; });
-const PUZZLE = { id: ZAGADKI[index].data, answer: ZAGADKI[index].haslo.toLocaleLowerCase('pl').trim(), image: ZAGADKI[index].obrazek };
+const PUZZLE = {
+  id: ZAGADKI[index].data,
+  answer: ZAGADKI[index].haslo.toLocaleLowerCase('pl').trim(),
+  image: ZAGADKI[index].obrazek
+};
 setInterval(() => { if (today() !== START_DAY) location.reload(); }, 30000);
 
 function label(n) {
@@ -75,7 +79,6 @@ function label(n) {
   return 'Obrazek ' + word;
 }
 
-// Lista awaryjna: działa, gdy plik otwierasz z dysku i przeglądarka nie może czytać baza.txt
 const BACKUP = `wiertarka udarowa
 wiertarka
 wiertarko-wkrętarka
@@ -117,8 +120,7 @@ latarka
 aparat fotograficzny
 suszarka do włosów`;
 
-// Rysunek zastępczy, gdy brakuje zdjęcia
-const PLACEHOLDER = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200"><path fill="#555" d="M10 85h65v8H10zM75 74h30v30H75z"/><rect x="105" y="55" width="140" height="65" rx="22" fill="#f2b705"/><path fill="#333" d="M175 115h45l15 55h-45zM180 157h70v28h-70zM120 120h12v35h-12z"/><path stroke="#333" stroke-width="10" d="M180 125l-18 15"/></svg>');
+const PLACEHOLDER = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200"><path fill="#777" d="M10 85h65v8H10zM75 74h30v30H75z"/><rect x="105" y="55" width="140" height="65" rx="12" fill="#ccc" stroke="#111" stroke-width="4"/><path fill="#333" d="M175 115h45l15 55h-45zM180 157h70v28h-70zM120 120h12v35h-12z"/><path stroke="#111" stroke-width="8" d="M180 125l-18 15"/></svg>');
 
 const MAX = 7;
 const $ = id => document.getElementById(id);
@@ -130,18 +132,15 @@ try { guesses = JSON.parse(localStorage.getItem(KEY)) || []; } catch {}
 
 function score(guess) {
   const g = letters(guess), a = letters(PUZZLE.answer), left = {};
-  const result = g.map((c, i) => {
-    if (c === a[i]) return 'green';
-    return 'red';
-  });
+  const result = g.map((c, i) => (c === a[i] ? 'black' : 'white'));
   a.forEach((c, i) => { if (g[i] !== c) left[c] = (left[c] || 0) + 1; });
   g.forEach((c, i) => {
-    if (result[i] !== 'green' && left[c]) { result[i] = 'yellow'; left[c]--; }
+    if (result[i] !== 'black' && left[c]) { result[i] = 'gray'; left[c]--; }
   });
   return result;
 }
 
-function wordRow(text, colors) {
+function wordRow(text, states) {
   const row = document.createElement('div');
   row.className = 'row';
   let i = 0;
@@ -151,15 +150,14 @@ function wordRow(text, colors) {
     for (const c of letters(part)) {
       const box = document.createElement('span');
       box.className = 'letter';
-      if (colors) {
+      if (states) {
         box.textContent = c;
-        box.style.animationDelay = i * 0.04 + 's';
-        box.classList.add(colors[i]);
-        box.title = { green: 'dobre miejsce', yellow: 'inne miejsce', red: 'brak' }[colors[i]];
+        box.classList.add(states[i]);
+        box.title = { black: 'dobre miejsce', gray: 'inne miejsce', white: 'brak' }[states[i]];
       }
-      word.append(box); i++;
+      word.append(box);
+      i++;
     }
-    // długie wyrazy mieszczą się na telefonie
     word.style.setProperty('--s', `min(24px, calc((100vw - 90px) / ${Math.max(12, letters(part).length)}))`);
     row.append(word);
   }
@@ -170,13 +168,12 @@ const won = () => guesses.includes(PUZZLE.answer);
 const over = () => won() || guesses.length >= MAX;
 
 function render() {
-  // 1. próba: 0 odkrytych kawałków, 2. próba: 1 ... 7. próba: wszystkie 6
   [...$('tiles').children].forEach((t, i) => t.classList.toggle('open', over() || i < guesses.length));
   $('rows').replaceChildren(...guesses.map(g => wordRow(g, score(g))).reverse());
   $('form').hidden = over();
   $('share').hidden = !over();
-  $('info').textContent = won() ? `🎉 Brawo! Szop zajumał: ${PUZZLE.answer}`
-    : over() ? `🦝 Szop uciekł! Zajumał: ${PUZZLE.answer}`
+  $('info').textContent = won() ? `Brawo! Szop zajumał: ${PUZZLE.answer}`
+    : over() ? `Szop uciekł! Zajumał: ${PUZZLE.answer}`
     : `Próba ${guesses.length + 1} z ${MAX}`;
 }
 
@@ -200,8 +197,8 @@ $('form').onsubmit = e => {
 };
 
 $('share').onclick = async () => {
-  const icons = { green: '🟩', yellow: '🟨', red: '🟥' };
-  const text = `🦝 Co zajumał szop, ${label(index + 1).toLowerCase()}: ${won() ? guesses.length : 'X'}/${MAX}\n` +
+  const icons = { black: '⬛', gray: '⬜', white: '▫️' };
+  const text = `Co zajumał szop, ${label(index + 1).toLowerCase()}: ${won() ? guesses.length : 'X'}/${MAX}\n` +
     guesses.map(g => score(g).map(c => icons[c]).join('')).join('\n');
   try { await navigator.clipboard.writeText(text); $('info').textContent = 'Wynik skopiowany!'; }
   catch { prompt('Skopiuj wynik:', text); }
@@ -220,7 +217,8 @@ async function loadWords() {
 
 for (let i = 0; i < 6; i++) {
   const t = document.createElement('div');
-  t.className = 'tile'; t.textContent = '🐾';
+  t.className = 'tile';
+  t.textContent = i + 1;
   $('tiles').append(t);
 }
 $('img').onerror = () => { $('img').onerror = null; $('img').src = PLACEHOLDER; };
