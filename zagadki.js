@@ -4,9 +4,9 @@
 // Zagadka pojawi się sama w podanym dniu. Daty muszą iść po kolei.
 const ZAGADKI = [
   {
-    data: '2026-12-01',
-    haslo: 'wiertarka udarowa',
-    obrazek: 'https://a.allegroimg.com/original/11cd1c/30cb334641f8b977836eaa8ffc6c/YATO-WIERTARKA-UDAROWA-ELEKTRYCZNA-1200W-Z-UCHWYTEM-16MM-II-BIEGI'
+    data: '2026-12-08',
+    haslo: 'miarka zwijana',
+    obrazek: 'https://www.putzsystem.pl/foto/produkt_big/230/miara-zwijana-tasma-miernicza-25-mm-shark-z-blokada-abs-nylon-5m.jpg'
   },
 
   // Wzór: usuń ukośniki i uzupełnij
